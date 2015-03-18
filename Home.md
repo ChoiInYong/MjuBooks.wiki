@@ -9,3 +9,10 @@ Welcome to the MjuBooks wiki!
 ## References
 
 * [앱 디자인 패턴 별로 스크린샷 모아놓은 사이트](http://www.pttrns.com)
+* [UI와 관련된 오픈소스 라이브러리 검색](https://www.cocoacontrols.com)
+
+
+## Libraries
+* [http://cocoapods.org](http://cocoapods.org) - [프로젝트 설정](http://helloworld.naver.com/helloworld/textyle/444849)
+* [AFNetworking](https://github.com/AFNetworking/AFNetworking)
+* 
