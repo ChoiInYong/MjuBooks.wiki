@@ -15,6 +15,8 @@ Welcome to the MjuBooks wiki!
 * [UI와 관련된 오픈소스 라이브러리 검색](https://www.cocoacontrols.com)
 * [JSON<->NSDictionary](http://10apps.tistory.com/149)
 * [iOS 세미나 자료](https://www.dropbox.com/sh/u2sh370iwjll9pz/AADftfynAYM4iMyUsWA_VM4Ca?dl=0)
+  * [Objective-C 요약 #1](https://www.dropbox.com/s/t7gd0g36s2wup27/programming_objc.pptx?dl=0)
+  * [Objective-C 요약 #2](https://www.dropbox.com/s/ce7tzdmwa889hjf/programming_with_objc_2.pptx?dl=0)
 
 
 ## Libraries
