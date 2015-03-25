@@ -5,6 +5,9 @@ Welcome to the MjuBooks wiki!
 
 * [Apple developer documents](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
 * 국내 출간된 iOS 앱 개발 책 (iOS7 기반 개발서적이어야 합니다. -이전 버전과 많이 다름)
+  * [iOS7 프로그래밍](http://www.yes24.com/24/goods/12991132?scode=032&OzSrank=6)
+  * [아론 힐리가스의 iOS 프로그래밍](http://www.yes24.com/24/goods/15047748?scode=032&OzSrank=11)
+  * 두 책 다 제가 직접 구매해서 보지는 못했습니다.(목차보고 선택) 다른 책도 상관없지만 지나치게 예제 중심인 책들은 피하는 것이 좋을 것 같습니다.
 
 ## References
 
