@@ -14,6 +14,7 @@ Welcome to the MjuBooks wiki!
 * [앱 디자인 패턴 별로 스크린샷 모아놓은 사이트](http://www.pttrns.com)
 * [UI와 관련된 오픈소스 라이브러리 검색](https://www.cocoacontrols.com)
 * [JSON<->NSDictionary](http://10apps.tistory.com/149)
+* [iOS 세미나 자료](https://www.dropbox.com/sh/u2sh370iwjll9pz/AADftfynAYM4iMyUsWA_VM4Ca?dl=0)
 
 
 ## Libraries
